@@ -1,0 +1,10 @@
+CACHE MANIFEST
+# Zinzana-Store PS4 Host Cache v1.0
+
+CACHE:
+index.html
+style.css
+bg.jpg
+
+NETWORK:
+*
